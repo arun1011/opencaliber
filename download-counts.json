@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "arun1011/opencaliber",
-  "updated_at": "2026-12-17T05:44:39.699620+00:00",
+  "updated_at": "2026-12-18T02:15:15.846405+00:00",
   "legacy_pages_downloads": null,
   "assets": {},
   "daily_totals": [
@@ -283,6 +283,12 @@
     },
     {
       "date": "2026-12-17",
+      "total_downloads": 0,
+      "console_downloads": 0,
+      "agent_downloads": 0
+    },
+    {
+      "date": "2026-12-18",
       "total_downloads": 0,
       "console_downloads": 0,
       "agent_downloads": 0
